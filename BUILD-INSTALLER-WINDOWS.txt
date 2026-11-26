@@ -1,0 +1,12 @@
+TUNDEFARMARVPN PC — STAGE 2 DEVELOPMENT INSTALLER
+
+This package includes a Windows x64 command-line build with an integration wrapper for the official WireGuard for Windows executable. It is not a production VPN client and has no TundeFarmarVPN kill switch.
+
+To build the Windows installation wizard on Windows 10/11 x64:
+1. Install Inno Setup from https://jrsoftware.org/isdl.php
+2. Extract this package.
+3. Open PowerShell in the extracted TundeFarmarVPN folder.
+4. Run: .\dist\installer\build-installer.ps1
+5. Find the generated Setup.exe in: .\dist\output\
+
+The setup wizard installs the command-line development build. It does not install WireGuard itself or provision VPN servers. Install the official WireGuard for Windows application separately if you want to test the tunnel-service adapter.
